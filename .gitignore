@@ -1,0 +1,13 @@
+build/
+dist/
+*.zip
+*.log
+.vscode/
+
+# Local research, generated game metadata, and build/debug output.
+/research/
+/output/
+/pakstore.json
+*.dll
+*.pdb
+*.obj
